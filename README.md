@@ -21,6 +21,3 @@ Python 3.13 was used.
 
 ## Data
 NOAA-20 active-fire detections aggregated on 148 grid cells (0.5° × 0.625°) over Kalimantan, 2023-01-01 to 2026-11-25. Source and DOI: TODO.
-
-## Citation
-TODO (add paper reference when available).
